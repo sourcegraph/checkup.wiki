@@ -1,6 +1,6 @@
 1. Create two IAM users. One user has `AmazonS3FullAccess`. The other user has `AmazonS3ReadOnlyAccess` (the credentials for this user will become public...)
 
-2. Create an S3 bucket with the following CORS configuration:
+2. Create an S3 bucket (in region US Standard) with the following CORS configuration:
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <CORSConfiguration xmlns="http://s3.amazonaws.com/doc/2006-03-01/">
